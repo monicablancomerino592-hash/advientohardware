@@ -1,18 +1,18 @@
-\<!DOCTYPE html>
-\<html lang="es">
-\<head>
-\<meta charset="utf-8">
-\<title>Adviento Hardware · Calendario de componentes de un ordenador\</title>
-\<meta name="claude:search" content="Web de un calendario de adviento en español con 24 casillas, una por cada componente de un ordenador: placa base, CPU, RAM, GPU, SSD, fuente, periféricos y cables. Al abrir cada solapa se ve una ilustración realista del componente y una ficha con explicación y comando de ejemplo. Diseño de sitio web navideño con nieve cayendo, luces, solapas tipo regalo con lazo dorado, cabecera, progreso y modo claro u oscuro.">
-\<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-\<link rel="stylesheet" href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800\&family=JetBrains+Mono:wght@500\&display=swap)">
-\<style>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Adviento Hardware · Calendario de componentes de un ordenador\</title>
+<meta name="claude:search" content="Web de un calendario de adviento en español con 24 casillas, una por cada componente de un ordenador: placa base, CPU, RAM, GPU, SSD, fuente, periféricos y cables. Al abrir cada solapa se ve una ilustración realista del componente y una ficha con explicación y comando de ejemplo. Diseño de sitio web navideño con nieve cayendo, luces, solapas tipo regalo con lazo dorado, cabecera, progreso y modo claro u oscuro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800\&family=JetBrains+Mono:wght@500\&display=swap)">
+<style>
 :root{--bg:#f4f6fa;--surface:#fff;--ink:#0f172a;--muted:#586377;--line:#e1e6ef;--brand:#2563eb;--brandink:#fff;--shadow:0 10px 30px rgba(15,23,42,.08);--a:#aab4bd;--b:#37474f;--c:#ff7043;--d:#26c6da;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1118;--surface:#131b25;--ink:#e8edf5;--muted:#93a1b5;--line:#243040;--brand:#5b9dff;--brandink:#0b1118;--shadow:0 10px 30px rgba(0,0,0,.45)}}
 :root[data-theme="dark"]{--bg:#0b1118;--surface:#131b25;--ink:#e8edf5;--muted:#93a1b5;--line:#243040;--brand:#5b9dff;--brandink:#0b1118;--shadow:0 10px 30px rgba(0,0,0,.45)}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
-\*{box-sizing:border-box}
+*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
 button{font:inherit;cursor:pointer;color:inherit}
@@ -205,38 +205,46 @@ h1{background:linear-gradient(100deg,var(--ink) 35%,var(--brand) 70%,#d4a017);-w
 .cd b{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums;line-height:1.1}
 .cd span{font-size:.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .md.rv{grid-template-columns:1fr;max-width:520px}
-\#rvq{font-size:1.1rem}
-\</style>
-\</head>
-\<body>
-\<svg width="0" height="0" style="position:absolute" aria-hidden="true">\<defs>
-\<linearGradient id="gA" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#f3f5f7"/>\<stop offset=".55" stop-color="#c9d0d6"/>\<stop offset="1" stop-color="#8e99a3"/>\</linearGradient>
-\<linearGradient id="gB" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#55616c"/>\<stop offset=".5" stop-color="#2d363f"/>\<stop offset="1" stop-color="#1a2026"/>\</linearGradient>
-\<linearGradient id="gC" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#ffb28c"/>\<stop offset=".5" stop-color="#ff7043"/>\<stop offset="1" stop-color="#c2410c"/>\</linearGradient>
-\<linearGradient id="gD" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#8aeef7"/>\<stop offset=".5" stop-color="#26c6da"/>\<stop offset="1" stop-color="#0e8a99"/>\</linearGradient>
-\<filter id="bv" x="-8%" y="-8%" width="116%" height="116%">\<feGaussianBlur in="SourceAlpha" stdDeviation="1" result="bl"/>\<feSpecularLighting in="bl" surfaceScale="2.4" specularConstant=".75" specularExponent="20" lighting-color="#ffffff" result="sp">\<feDistantLight azimuth="235" elevation="55"/>\</feSpecularLighting>\<feComposite in="sp" in2="SourceAlpha" operator="in" result="sp2"/>\<feComposite in="SourceGraphic" in2="sp2" operator="arithmetic" k1="0" k2="1" k3=".6" k4="0"/>\</filter>
-\</defs>\</svg>
-\<header class="top">\<div class="wrap">
-\<div class="brand">\<span class="logo">\<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">\<rect x="7" y="7" width="10" height="10" rx="2"/>\<path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>\</svg>\</span>\<span>Adviento\<b>Hardware\</b>\</span>\</div>
-\<nav>\<button class="lnk" id="goCal">Calendario\</button>\<button class="lnk" id="goInfo">Cómo funciona\</button>\<span class="pill">\<b id="pn">0\</b>/24\</span>\<button class="lnk" id="tSnd" aria-label="Sonido">🔊\</button>\<button class="lnk" id="tSnow" aria-label="Nieve">❄\</button>\<button class="lnk" id="theme" aria-label="Cambiar tema">◐\</button>\</nav>
-\</div>\</header>
-\<main>
-\<div class="wrap hero">
-\<div class="hv" id="hv" aria-hidden="true">\</div>\<span class="eyebrow">🎄 Diciembre 2026 · 24 casillas\</span>
-\<h1>Una Navidad de hardware: un componente cada día\</h1>
-\<p class="lead">De la placa base a los periféricos: abre una solapa al día y aprende qué hace cada pieza, con una ilustración y un comando para comprobarlo en tu equipo.\</p>
-\<div class="cta">\<button class="btn p" id="todayBtn">Abrir la casilla de hoy\</button>\<button class="btn" id="demo">Modo demo: desbloquear todas\</button>\<button class="btn" id="share">Copiar mi resumen\</button>\<button class="btn" id="rvBtn">Repaso rápido\</button>\</div>
-\<p class="sub" id="todayTxt" style="margin:12px 0 0">\</p>\<div class="cd" id="cd">\</div>
-\<div class="stats" id="stats">\</div>\<div class="prog">\<div class="row">\<span>Tu progreso\</span>\<span>\<span id="pn2">0\</span> de 24 abiertas\</span>\</div>\<div class="bar">\<i id="pb">\</i>\</div>\</div>
-\</div>
-\<div class="wrap" id="cal">\<div class="tools">\<input id="q" type="search" placeholder="Buscar componente…" aria-label="Buscar componente">\<div class="chips" id="chips">\</div>\</div>
-\<div class="cab">\<div class="cabh">\<span class="led">\</span>NOEL EDITION · 24 SLOTS\<span id="cabs">\</span>\</div>\<div class="grid" id="grid">\</div>\</div>\</div>
-\<section>\<div class="wrap">\<h2 class="s">Tu PC virtual\</h2>\<p class="sub" id="slotsub">\</p>\<div class="slots" id="slots">\</div>\<h2 class="s" style="margin-top:30px">Logros\</h2>\<p class="sub">Desbloquéalos abriendo casillas, acertando preguntas y guardando favoritas o notas.\</p>\<div class="ach" id="ach">\</div>\</div>\</section>
-\<section id="info">\<div class="wrap">
-\<h2 class="s">Cómo funciona\</h2>\<p class="sub">Un calendario sencillo para aprender hardware poco a poco.\</p>
-\<div class="cards">
-\<div class="card">\<div class="ic">1\</div>\<h3>Una casilla al día\</h3>\<p>Cada día de diciembre se desbloquea una solapa nueva. Las futuras permanecen bloqueadas.\</p>\</div>
-\<div class="card">\<div class="ic">2\</div>\<h3>Aprende qué es\</h3>\<p>Una ficha breve explica la función de cada pieza y un dato que quizá no conocías.\</p>\</div>
+#rvq{font-size:1.1rem}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">\<defs>
+<linearGradient id="gA" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#f3f5f7"/>\<stop offset=".55" stop-color="#c9d0d6"/>\<stop offset="1" stop-color="#8e99a3"/>\</linearGradient>
+<linearGradient id="gB" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#55616c"/>\<stop offset=".5" stop-color="#2d363f"/>\<stop offset="1" stop-color="#1a2026"/>\</linearGradient>
+<linearGradient id="gC" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#ffb28c"/>\<stop offset=".5" stop-color="#ff7043"/>\<stop offset="1" stop-color="#c2410c"/>\</linearGradient>
+<linearGradient id="gD" x1="0" y1="0" x2="0" y2="1">\<stop offset="0" stop-color="#8aeef7"/>\<stop offset=".5" stop-color="#26c6da"/>\<stop offset="1" stop-color="#0e8a99"/>\</linearGradient>
+<filter id="bv" x="-8%" y="-8%" width="116%" height="116%">\<feGaussianBlur in="SourceAlpha" stdDeviation="1" result="bl"/>\<feSpecularLighting in="bl" surfaceScale="2.4" specularConstant=".75" specularExponent="20" lighting-color="#ffffff" result="sp">\<feDistantLight azimuth="235" elevation="55"/>\</feSpecularLighting>\<feComposite in="sp" in2="SourceAlpha" operator="in" result="sp2"/>\<feComposite in="SourceGraphic" in2="sp2" operator="arithmetic" k1="0" k2="1" k3=".6" k4="0"/>\</filter>
+</defs></svg>
+<header class="top"><div class="wrap">
+<div class="brand">
+<span class="logo">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">\<rect x="7" y="7" width="10" height="10" rx="2"/>\<path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>\</svg>\</span>\<span>Adviento\<b>Hardware\</b>\</span>\</div>
+<nav>
+<button class="lnk" id="goCal">Calendario</button>
+<button class="lnk" id="goInfo">Cómo funciona</button>
+<span class="pill">
+<b id="pn">0</b>24</span>
+<button class="lnk" id="tSnd" aria-label="Sonido">🔊</button><button class="lnk" id="tSnow" aria-label="Nieve">❄</button><button class="lnk" id="theme" aria-label="Cambiar tema">◐</button></nav>
+</div>
+</header>
+<main>
+<div class="wrap hero">
+<div class="hv" id="hv" aria-hidden="true">\</div>\<span class="eyebrow">🎄 Diciembre 2026 · 24 casillas</span>
+<h1>Una Navidad de hardware: un componente cada día</h1>
+<p class="lead">De la placa base a los periféricos: abre una solapa al día y aprende qué hace cada pieza, con una ilustración y un comando para comprobarlo en tu equipo.</p>
+<div class="cta"><button class="btn p" id="todayBtn">Abrir la casilla de hoy</button><button class="btn" id="demo">Modo demo: desbloquear todas</button><button class="btn" id="share">Copiar mi resumen\</button>\<button class="btn" id="rvBtn">Repaso rápido\</button>\</div>
+<p class="sub" id="todayTxt" style="margin:12px 0 0"></p><div class="cd" id="cd"></div>
+<div class="stats" id="stats"></div><div class="prog"><div class="row"><span>Tu progreso</span><span><span id="pn2">0</span> de 24 abiertas</span></div><div class="bar"><i id="pb"></i></div></div>
+</div>
+<div class="wrap" id="cal"><div class="tools"><input id="q" type="search" placeholder="Buscar componente…" aria-label="Buscar componente"><div class="chips" id="chips"></div></div>
+<div class="cab"><div class="cabh"><span class="led"></span>NOEL EDITION · 24 SLOTS<span id="cabs"></span></div><div class="grid" id="grid"></div></div></div>
+<section><div class="wrap"><h2 class="s">Tu PC virtual</h2><p class="sub" id="slotsub"></p><div class="slots" id="slots"></div><h2 class="s" style="margin-top:30px">Logros</h2><p class="sub">Desbloquéalos abriendo casillas, acertando preguntas y guardando favoritas o notas.</p><div class="ach" id="ach"></div></div></section>
+<section id="info"><div class="wrap">
+<h2 class="s">Cómo funciona</h2><p class="sub">Un calendario sencillo para aprender hardware poco a poco.</p>
+<div class="cards">
+<div class="card">\<div class="ic">1\</div>\<h3>Una casilla al día\</h3>\<p>Cada día de diciembre se desbloquea una solapa nueva. Las futuras permanecen bloqueadas.\</p>\</div>
+<div class="card">\<div class="ic">2\</div>\<h3>Aprende qué es\</h3>\<p>Una ficha breve explica la función de cada pieza y un dato que quizá no conocías.\</p>\</div>
 \<div class="card">\<div class="ic">3\</div>\<h3>Compruébalo\</h3>\<p>Algunas fichas traen un comando para ver ese componente en tu propio equipo.\</p>\</div>
 \</div>\</div>\</section>
 \</main>
